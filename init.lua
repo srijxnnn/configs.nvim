@@ -73,7 +73,7 @@ require("lazy").setup({
 
 
 -- set colorscheme
-vim.cmd.colorscheme "catppuccin"
+vim.cmd.colorscheme "rose-pine"
 
 vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
 vim.api.nvim_set_hl(0, "NormalNC", { bg = "none" })
@@ -206,7 +206,6 @@ require('lspconfig')['html'].setup {
     capabilities = capabilities,
 }
 
-
 -- set up luasnip
 require("luasnip.loaders.from_vscode").lazy_load()
 
@@ -224,7 +223,7 @@ require('lsp_signature').setup(cfg)
 -- set up status line
 require('lualine').setup({
     options = {
-        theme = "catppuccin"
+        theme = "rose-pine"
     }
 })
 
