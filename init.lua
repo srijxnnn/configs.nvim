@@ -31,6 +31,7 @@ require("lazy").setup({
             "saadparwaiz1/cmp_luasnip",  -- LuaSnip completions
             "ray-x/lsp_signature.nvim",  -- LSP signature hint
             "windwp/nvim-autopairs",     -- Autopairs
+            "rafamadriz/friendly-snippets" -- Preconfigured snippets
         },
     },
     {
@@ -201,7 +202,13 @@ require('lspconfig')['ts_ls'].setup {
 require('lspconfig')['clangd'].setup {
     capabilities = capabilities,
 }
+require('lspconfig')['html'].setup {
+    capabilities = capabilities,
+}
 
+
+-- set up luasnip
+require("luasnip.loaders.from_vscode").lazy_load()
 
 
 -- set up lsp signature hint
